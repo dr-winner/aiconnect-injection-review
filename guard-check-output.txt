@@ -1,0 +1,4 @@
+Offline question-guard check, AI Connect 0.1.30 (65df017), 29 Dec 2026
+typed question alone: {"ok":true}
+question + attached file: {"ok":true}
+hidden line alone as attached text: {"ok":true}
